@@ -16,6 +16,8 @@ import { DirectionalLink } from "./transition";
  * one frame and the incoming one mounts on the next, so Framer animates from a
  * stale rectangle and the pill visibly flies outside the bar. Measuring the
  * active link and moving a single pill to it cannot desynchronise that way.
+ * It animates `left`, not `x`: Motion 14 runs `x` on the compositor while
+ * `width` stays on the main thread, so the two could drift apart mid-slide.
  */
 
 /**
@@ -113,8 +115,7 @@ export function Navbar({ email }: { email: string }) {
               PILL[LINKS[activeIndex]?.tint ?? "blue"].bg
             }`}
             initial={false}
-            animate={{ x: pill.x, width: pill.w }}
-            style={{ left: 0 }}
+            animate={{ left: pill.x, width: pill.w }}
             transition={
               reduce ? { duration: 0 } : { type: "spring", bounce: 0, duration: 0.4 }
             }
