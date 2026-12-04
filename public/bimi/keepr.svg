@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny-ps" viewBox="0 0 1024 1024">
+<title>Keepr</title>
+<rect width="1024" height="1024" fill="#1f3a2e"/>
+<g transform="translate(314.6 261.4) scale(1.4)">
+<path d="M0 0H70Q104 0 104 34V188L182 117H282L182 232L282 334V357H0Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+<circle cx="105" cy="219" r="37" fill="#1f3a2e"/>
+<path d="M86 240H124L150 361H58Z" fill="#1f3a2e"/>
+</g>
+</svg>

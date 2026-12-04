@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny-ps" viewBox="0 0 100 100">
+<title>Stadiq</title>
+<rect width="100" height="100" fill="#221f19"/>
+<g transform="translate(22 22) scale(0.56)" fill="#fbfaf7">
+<path d="M0 0 H42 V29 H0 Z"/>
+<path d="M50 0 H100 V53 H64 L50 39 Z"/>
+<path d="M0 36 H42 V39 L30 51 V100 H0 Z"/>
+<path d="M37 100 V59 L58 59 H100 V100 Z"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny-ps" viewBox="0 0 1024 1024">
+<title>Korf</title>
+<rect width="1024" height="1024" fill="#2DB36E"/>
+<g transform="rotate(-6 512 512)">
+<path d="M312 196H712V812L645 772L578 812L512 772L446 812L379 772L312 812Z" fill="#FAF8F5"/>
+<path d="M392 320H632M392 408H560" fill="none" stroke="#2DB36E" stroke-width="40" stroke-linecap="round"/>
+<path d="M410 560Q512 650 614 560" fill="none" stroke="#2DB36E" stroke-width="44" stroke-linecap="round"/>
+</g>
+</svg>
