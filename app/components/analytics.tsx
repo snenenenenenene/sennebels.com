@@ -79,7 +79,7 @@ export function PostHogAnalytics() {
             const path = event.properties?.$current_url
               ? new URL(event.properties.$current_url).pathname
               : "";
-            const product = path.startsWith("/buurtsit") ? "buurtsit" : "sennebels";
+            const product = path.startsWith("/buurtsit") ? "buurtsit" : "portfolio";
             event.properties = { ...event.properties, product, platform: "web" };
           }
           return event;
