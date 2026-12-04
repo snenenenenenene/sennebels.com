@@ -65,6 +65,8 @@ export default function About() {
           marks={ABOUT_REBUS}
           className="mt-8 max-w-[62ch] text-lede leading-[2.2] text-ink-2"
         />
+        {/* Third-person version of the same claim: the passage search and AI answers quote. */}
+        <p className="mt-6 max-w-[62ch] text-body text-ink-3">{PERSON.summary}</p>
         <Link
           href={PROJECTS_PATH}
           className="mt-4 inline-flex w-fit min-h-tap items-center gap-2 text-body font-medium text-tone-blue underline-offset-4 hover:underline"

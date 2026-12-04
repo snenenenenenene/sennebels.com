@@ -26,7 +26,7 @@ const fraunces = Fraunces({
 const TITLE = `${PERSON.name}, ${PERSON.jobTitle}`;
 /** Kept under 160 characters: past that, Google truncates it in the result. */
 const DESCRIPTION =
-  "Senior product engineer in Antwerp. Six years remote-first building web, mobile and AI products in TypeScript, for Tomorrowland, Kaedim and Flanders.";
+  "Freelance React Native and web developer in Antwerp, Belgium. Six years of mobile, web and AI products in TypeScript, for Tomorrowland, Kaedim and Flanders.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://sennebels.com"),
@@ -92,9 +92,19 @@ const schema = {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      url: SITE_URL,
+      name: PERSON.name,
+      description: DESCRIPTION,
+      inLanguage: "en",
+      publisher: { "@id": PERSON_ID },
+    },
+    {
       "@type": "ProfilePage",
       "@id": `${SITE_URL}/#profile`,
       url: SITE_URL,
+      isPartOf: { "@id": `${SITE_URL}/#website` },
       mainEntity: { "@id": PERSON_ID },
     },
     {
