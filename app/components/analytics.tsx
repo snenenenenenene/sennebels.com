@@ -26,10 +26,6 @@ import posthog from "posthog-js";
  * why the traffic count is the real one: nothing is stored on the
  * visitor's device, so there is no opt-in to decline and no silent
  * majority missing from the numbers.
- *
- * Push notifications are not fired from here: PostHog forwards the events it
- * is told to, to /api/discord/posthog. Doing it client-side would mean
- * shipping the ntfy topic to the browser.
  */
 
 const KEY = process.env.NEXT_PUBLIC_POSTHOG_KEY;
