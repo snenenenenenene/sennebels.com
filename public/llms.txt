@@ -13,6 +13,8 @@
 - [About](https://sennebels.com/about): experience, skills, education
 - [Projects](https://sennebels.com/projects): case studies of the products he builds and runs
 - [Freelance React Native developer](https://sennebels.com/react-native-developer): the React Native apps he has shipped, what drives a quote for a React Native app, and whether React Native suits a new app. No rates are published.
+- [React vs React Native](https://sennebels.com/blog/react-vs-react-native): what carries over from React and what does not.
+- [React Native vs Flutter](https://sennebels.com/blog/react-native-vs-flutter): language, rendering and when each is the better pick.
 - [Now](https://sennebels.com/now): what he is working on this month
 - [Fun](https://sennebels.com/fun): life away from the keyboard
 - [CV](https://sennebels.com/assets/CV%20Senne%20Bels.pdf)

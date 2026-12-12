@@ -23,7 +23,7 @@ const fraunces = Fraunces({
   display: "swap",
 });
 
-const TITLE = `${PERSON.name}, ${PERSON.jobTitle}`;
+const TITLE = `${PERSON.name} | Freelance React Native developer, ${PERSON.locality}`;
 /** Kept under 160 characters: past that, Google truncates it in the result. */
 const DESCRIPTION =
   "Freelance React Native and web developer in Antwerp, Belgium. Six years of mobile, web and AI products in TypeScript, for Tomorrowland, Kaedim and Flanders.";
