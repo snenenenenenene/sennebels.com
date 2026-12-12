@@ -460,11 +460,11 @@ export const EXPERIENCE: {
  */
 export const HIRE = {
   path: "/react-native-developer",
-  title: "Freelance React Native developer in Belgium",
+  title: "Hire a React Native developer in Antwerp, Belgium",
   description:
-    "Senne Bels is a freelance React Native developer in Antwerp. He builds iOS and Android apps with Expo and TypeScript, the Tomorrowland app among them.",
-  heading: "Freelance React Native developer",
-  lede: "I’m Senne, a freelance React Native developer in Antwerp, Belgium. I build iOS and Android apps from one TypeScript codebase on Expo. Right now that means the Tomorrowland app, and leading frontend at BeeDee.",
+    "Hire a React Native developer in Antwerp, Belgium. Senne Bels is a freelance React Native app developer for startups and agencies, with the Tomorrowland app behind him.",
+  heading: "Hire a React Native developer",
+  lede: "I’m Senne, a freelance React Native app developer in Antwerp, Belgium, and I work with startups and agencies. I build iOS and Android apps from one TypeScript codebase on Expo. Right now that means the Tomorrowland app, and leading frontend at BeeDee.",
   quote:
     "There are no rates on this site, because the price depends on the app. Email me what it needs to do, who it is for and when it has to ship, and the quote comes back for that scope.",
 } as const;
@@ -486,6 +486,16 @@ export const HIRE_FAQ: { q: string; a: string; sources: (keyof typeof HIRE_SOURC
   {
     q: "How much does a React Native app cost?",
     a: "It depends on what the app has to do, so a quote is built from a few inputs: the features in scope, whether it ships on iOS, Android or both, whether it needs a backend or connects to one you already run, whether the design is finished or still to be made, and the date it has to launch. Send me those and the quote comes back for that scope.",
+    sources: [],
+  },
+  {
+    q: "How do I hire a React Native developer?",
+    a: "Email me what the app has to do, who it is for and when it has to ship. I reply with whether I am the right fit and what the work would take. If we go ahead, you get a quote for that scope. I work freelance through my studio Okapi Works, and I take on contract work.",
+    sources: [],
+  },
+  {
+    q: "React Native or Flutter for a startup app?",
+    a: "For most startups I would pick React Native. It uses TypeScript, so the same people can work on the app and the website, and it builds on the React ecosystem. Flutter is a fair choice too: it is made by Google, uses the Dart language and draws its own interface. If your team already knows Dart, or the app is mostly custom graphics, Flutter can be the better fit.",
     sources: [],
   },
   {

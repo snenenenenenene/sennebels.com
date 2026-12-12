@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ArrowRight, ChatCircleText, DeviceMobile, EnvelopeSimple } from "@phosphor-icons/react/dist/ssr";
+import { ARTICLES, articlePath } from "../data/articles";
 import { FEATURED, HIRE, HIRE_FAQ, HIRE_SOURCES, PERSON } from "../data/portfolio";
 import { pageOpenGraph, pageTwitter, PERSON_ID, SITE_URL } from "../data/seo";
 import { ACCENT_TEXT, CARD_TINT, Heading, Surface } from "../components/ui";
@@ -128,6 +129,21 @@ export default function ReactNativeDeveloper() {
               </Surface>
             ))}
           </div>
+        </section>
+
+        <section id="reading" className={`flex max-w-[70ch] flex-col gap-3 pt-20 ${ANCHOR}`}>
+          <Heading as="h2" icon={ChatCircleText} tint="red">
+            Choosing a stack
+          </Heading>
+          <ul className="flex flex-col gap-2">
+            {ARTICLES.map((a) => (
+              <li key={a.slug}>
+                <a href={articlePath(a.slug)} className={INLINE_LINK}>
+                  {a.title}
+                </a>
+              </li>
+            ))}
+          </ul>
         </section>
       </main>
     </PageTransition>

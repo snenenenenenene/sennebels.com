@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { FEATURED, HIRE } from "./data/portfolio";
+import { ARTICLES, articlePath } from "./data/articles";
 import { PROJECTS, PROJECTS_PATH, projectPath } from "./data/projects";
 
 const SITE = "https://sennebels.com";
@@ -34,6 +35,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified,
       changeFrequency: "yearly" as const,
       priority: 0.8,
+    })),
+    ...ARTICLES.map((a) => ({
+      url: `${SITE}${articlePath(a.slug)}`,
+      lastModified,
+      changeFrequency: "yearly" as const,
+      priority: 0.6,
     })),
     ...PROJECTS.map((project) => ({
       url: `${SITE}${projectPath(project.slug)}`,

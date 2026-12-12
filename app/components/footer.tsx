@@ -1,4 +1,4 @@
-import { ArrowUpRight, Clock, FolderSimple, DeviceMobile, EnvelopeSimple, FileText, GithubLogo, LinkedinLogo, XLogo } from "@phosphor-icons/react/dist/ssr";
+import { ArrowUpRight, Clock, FolderSimple, DeviceMobile, EnvelopeSimple, FileText, GithubLogo, LinkedinLogo, ShieldCheck, XLogo } from "@phosphor-icons/react/dist/ssr";
 import { HIRE, PERSON, PRODUCT_LINKS } from "../data/portfolio";
 import { TAP, type Tint } from "./ui";
 import { PROJECTS_PATH } from "../data/projects";
@@ -23,6 +23,7 @@ const MORE = [
   { label: "Projects", href: PROJECTS_PATH, icon: FolderSimple, external: false },
   { label: "Now", href: "/now", icon: Clock, external: false },
   { label: "Hire me", href: HIRE.path, icon: DeviceMobile, external: false },
+  { label: "Privacy", href: "/privacy", icon: ShieldCheck, external: false },
 ];
 
 const PRODUCTS = PRODUCT_LINKS.map((p) => ({ label: p.name, href: p.href, icon: ArrowUpRight, tint: "blue" as Tint }));
