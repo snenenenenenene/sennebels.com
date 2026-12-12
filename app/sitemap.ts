@@ -15,6 +15,8 @@ const PAGES: { path: string; priority: number; changeFrequency: MetadataRoute.Si
   { path: "/about", priority: 0.9, changeFrequency: "monthly" },
   { path: PROJECTS_PATH, priority: 0.9, changeFrequency: "monthly" },
   { path: HIRE.path, priority: 0.9, changeFrequency: "monthly" },
+  { path: "/nl/website-laten-maken-antwerpen", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/nl/app-laten-maken", priority: 0.8, changeFrequency: "monthly" },
   { path: "/now", priority: 0.7, changeFrequency: "monthly" },
   { path: "/privacy", priority: 0.2, changeFrequency: "yearly" },
   { path: "/fun", priority: 0.5, changeFrequency: "yearly" },

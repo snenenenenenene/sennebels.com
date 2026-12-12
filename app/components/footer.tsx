@@ -23,6 +23,8 @@ const MORE = [
   { label: "Projects", href: PROJECTS_PATH, icon: FolderSimple, external: false },
   { label: "Now", href: "/now", icon: Clock, external: false },
   { label: "Hire me", href: HIRE.path, icon: DeviceMobile, external: false },
+  { label: "Website laten maken", href: "/nl/website-laten-maken-antwerpen", icon: FileText, external: false },
+  { label: "App laten maken", href: "/nl/app-laten-maken", icon: DeviceMobile, external: false },
   { label: "Privacy", href: "/privacy", icon: ShieldCheck, external: false },
 ];
 
