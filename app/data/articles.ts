@@ -27,7 +27,7 @@ export const ARTICLES: Article[] = [
       },
       {
         heading: "Which one do you need",
-        body: "A website or web app needs React, usually with a framework such as Next.js. An app in the App Store and Google Play, from one codebase, needs React Native, usually on Expo. Many products need both, and that is where sharing TypeScript between them pays off.",
+        body: "For a website or web app, React is the usual choice, often with a framework such as Next.js. For an app in the App Store and Google Play from one codebase, React Native is one good option, usually on Expo. Many products need both, and that is where sharing TypeScript between them pays off.",
       },
     ],
   },
@@ -37,7 +37,7 @@ export const ARTICLES: Article[] = [
     description:
       "React Native or Flutter? How they differ in language, rendering and hiring, and when each one is the better pick for a new mobile app.",
     updated: "12 December 2026",
-    lead: "Both React Native and Flutter build iOS and Android apps from one codebase. React Native uses TypeScript and native views, and builds on the React ecosystem. Flutter uses Dart and draws its own interface. For most startups, React Native is easier to hire for and to share code with a website.",
+    lead: "Both React Native and Flutter build iOS and Android apps from one codebase. React Native uses TypeScript and native views, and builds on the React ecosystem. Flutter uses Dart and draws its own interface. If your team already writes React for the web, React Native lets it share skills and code with the website.",
     sections: [
       {
         heading: "Language and ecosystem",
@@ -53,7 +53,7 @@ export const ARTICLES: Article[] = [
       },
       {
         heading: "When I pick React Native",
-        body: "When the product also has a website in React, when the team writes TypeScript, or when you want one language across web, mobile and backend. That is how I build my own products, and the Tomorrowland app.",
+        body: "When the product also has a website in React, when the team writes TypeScript, or when you want one language across web, mobile and backend. That is how I build my own products.",
       },
     ],
   },

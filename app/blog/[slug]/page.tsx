@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: a.title,
     description: a.description,
     alternates: { canonical: `${SITE_URL}${articlePath(a.slug)}` },
-    openGraph: pageOpenGraph(articlePath(a.slug), `${a.title} | ${PERSON.name}`, a.description),
+    openGraph: { ...pageOpenGraph(articlePath(a.slug), `${a.title} | ${PERSON.name}`, a.description), type: "article" },
     twitter: pageTwitter(`${a.title} | ${PERSON.name}`, a.description),
   };
 }

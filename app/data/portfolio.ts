@@ -462,7 +462,7 @@ export const HIRE = {
   path: "/react-native-developer",
   title: "Hire a React Native developer in Antwerp, Belgium",
   description:
-    "Hire a React Native developer in Antwerp, Belgium. Senne Bels is a freelance React Native app developer for startups and agencies, with the Tomorrowland app behind him.",
+    "Hire a React Native developer in Antwerp, Belgium. Senne Bels is a freelance React Native app developer for startups and agencies, currently on the Tomorrowland app.",
   heading: "Hire a React Native developer",
   lede: "I’m Senne, a freelance React Native app developer in Antwerp, Belgium, and I work with startups and agencies. I build iOS and Android apps from one TypeScript codebase on Expo. Right now that means the Tomorrowland app, and leading frontend at BeeDee.",
   quote:
@@ -495,7 +495,7 @@ export const HIRE_FAQ: { q: string; a: string; sources: (keyof typeof HIRE_SOURC
   },
   {
     q: "React Native or Flutter for a startup app?",
-    a: "For most startups I would pick React Native. It uses TypeScript, so the same people can work on the app and the website, and it builds on the React ecosystem. Flutter is a fair choice too: it is made by Google, uses the Dart language and draws its own interface. If your team already knows Dart, or the app is mostly custom graphics, Flutter can be the better fit.",
+    a: "I usually pick React Native. It uses TypeScript, so the same people can work on the app and the website, and it builds on the React ecosystem. Flutter is a fair choice too: it is made by Google, uses the Dart language and draws its own interface. If your team already knows Dart, or the app is mostly custom graphics, Flutter can be the better fit.",
     sources: [],
   },
   {
