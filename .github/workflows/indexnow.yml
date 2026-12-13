@@ -1,0 +1,37 @@
+name: IndexNow
+on: deployment_status
+permissions:
+  contents: read
+  actions: read
+jobs:
+  submit:
+    if: github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production' && github.event.deployment.creator.login == 'vercel[bot]'
+    concurrency: indexnow-production
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --legacy-peer-deps --ignore-scripts --no-audit --no-fund
+      - name: Restore last accepted hashes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id=$(gh run list --workflow indexnow.yml --event deployment_status --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+          if [ -n "$id" ]; then
+            available=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/artifacts" --jq '.artifacts[] | select(.name == "indexnow-state" and .expired == false) | .id')
+            if [ -n "$available" ]; then
+              gh run download "$id" --name indexnow-state
+            fi
+          fi
+      - run: node scripts/indexnow.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: indexnow-state
+          path: indexnow.json
+          if-no-files-found: error

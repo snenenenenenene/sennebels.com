@@ -5,11 +5,6 @@ import { PROJECTS, PROJECTS_PATH, projectPath } from "./data/projects";
 
 const SITE = "https://sennebels.com";
 
-/**
- * Priority and changeFrequency are hints rather than instructions, but the
- * lastModified date is read: without one, a crawler has nothing to tell it a
- * page moved on. Build time is honest here because the whole site is static.
- */
 const PAGES: { path: string; priority: number; changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"] }[] = [
   { path: "", priority: 1, changeFrequency: "monthly" },
   { path: "/about", priority: 0.9, changeFrequency: "monthly" },
@@ -24,29 +19,25 @@ const PAGES: { path: string; priority: number; changeFrequency: MetadataRoute.Si
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
   return [
     ...PAGES.map(({ path, priority, changeFrequency }) => ({
       url: `${SITE}${path}`,
-      lastModified,
       changeFrequency,
       priority,
     })),
     ...FEATURED.map((project) => ({
       url: `${SITE}/work/${project.slug}`,
-      lastModified,
       changeFrequency: "yearly" as const,
       priority: 0.8,
     })),
     ...ARTICLES.map((a) => ({
       url: `${SITE}${articlePath(a.slug)}`,
-      lastModified,
+      lastModified: new Date(a.updated + " UTC"),
       changeFrequency: "yearly" as const,
       priority: 0.6,
     })),
     ...PROJECTS.map((project) => ({
       url: `${SITE}${projectPath(project.slug)}`,
-      lastModified,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
