@@ -80,6 +80,7 @@ export async function generateMetadata({
   // layout. Falling back to the site card keeps a share looking deliberate.
   const image = project.image ?? "/assets/og.png";
 
+  const dimensions = project.image ? project.imageSize : { width: 1200, height: 630 };
   return {
     title,
     description,
@@ -91,13 +92,13 @@ export async function generateMetadata({
       title,
       description,
       url: `https://sennebels.com/work/${project.slug}`,
-      images: [{ url: image, width: 1200, height: 630, alt: `${project.name}: ${project.title}` }],
+      images: [{ url: image, ...dimensions, alt: `${project.name}: ${project.title}` }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [image],
+      images: [{ url: image, alt: `${project.name}: ${project.title}` }],
     },
   };
 }

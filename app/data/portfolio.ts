@@ -47,6 +47,7 @@ export type Featured = {
   builtWith: { name: string; slug?: string }[];
   /** Real screenshot, or a spec panel when the work is confidential / has no shippable asset. */
   image?: string;
+  imageSize?: { width: number; height: number };
   spec?: { points: string[]; credit: string };
   /** Real screens from the shipped app, shown as a row on the case study. */
   gallery?: { src: string; caption: string }[];
@@ -206,6 +207,7 @@ export const FEATURED: Featured[] = [
       { name: "Figma", slug: "figma" },
     ],
     image: "/images/work/kaedim.webp",
+    imageSize: { width: 1600, height: 836 },
     gallery: [
       // The asset grid is already the hero image above, so it is not repeated here.
       { src: "/images/work/kaedim-viewer.webp", caption: "UV and texture views, and the stage-by-stage history beside them" },
@@ -327,6 +329,7 @@ export const FEATURED: Featured[] = [
       { name: "Semantic web" },
     ],
     image: "/images/work/lokaalbeslist.webp",
+    imageSize: { width: 1600, height: 1000 },
     seoTitle: "Lokaal Beslist: public decisions, searchable",
     regions: { codes: ["be"], label: "300+ Belgian municipalities" },
     lesson:
