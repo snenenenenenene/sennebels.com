@@ -98,7 +98,7 @@ export function Navbar({ email }: { email: string }) {
     >
       <nav
         aria-label="Primary"
-        className={`pointer-events-auto relative flex items-center gap-1 rounded-full py-1.5 pl-2 pr-1.5 ${GLASS}`}
+        className={`pointer-events-auto relative flex items-center min-[380px]:gap-1 rounded-full py-1.5 pl-2 pr-1.5 ${GLASS}`}
       >
         <Link
           href="/"
@@ -135,7 +135,7 @@ export function Navbar({ email }: { email: string }) {
               aria-current={active ? "page" : undefined}
               onMouseEnter={() => warm(l.warm)}
               onFocus={() => warm(l.warm)}
-              className={`relative z-10 flex min-h-tap w-[62px] items-center justify-center sm:w-[74px] text-callout font-medium transition-colors duration-200 ${
+              className={`relative z-10 flex min-h-tap min-w-[44px] px-0.5 min-[380px]:w-[62px] items-center justify-center sm:w-[74px] text-callout font-medium transition-colors duration-200 ${
                 active ? PILL[l.tint].text : "text-ink-2 hover:text-ink"
               }`}
             >
