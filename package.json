@@ -33,7 +33,7 @@
     "@types/react-dom": "^19.2.5",
     "@types/three": "^0.187.0",
     "cheerio": "^1.2.0",
-    "eslint": "^8.57.1",
+    "eslint": "^10.17.0",
     "eslint-config-next": "16.4.6",
     "playwright": "^1.66.0",
     "postcss": "8.5.34",
